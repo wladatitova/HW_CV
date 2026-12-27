@@ -1,0 +1,5 @@
+run,mode,head_lr,block_lr,seed,epochs,steps,P,K,margin
+A,,0.0,0.0,42,0,0,8,4,0.2
+B,random,0.0003,0.0,42,5,715,8,4,0.2
+C,batch-hard,0.0003,0.0,42,5,715,8,4,0.2
+D,batch-hard,0.0003,3e-05,42,5,715,8,4,0.2

@@ -1,0 +1,4 @@
+split,breeds,images,query,gallery
+train,23,4579,0,0
+val,7,1387,456,931
+test,7,1383,451,932
